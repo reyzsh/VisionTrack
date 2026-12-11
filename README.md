@@ -10,7 +10,7 @@
 
 ## Overview
 
-VISIONTRACK is an AI-powered computer vision application designed for real-time object detection, object tracking, entry and exit monitoring, and visual analytics.
+VisionTrack is an AI-powered computer vision application designed for real-time object detection, object tracking, entry and exit monitoring, and visual analytics.
 
 The system processes webcam footage using YOLO11 and ByteTrack, records object movement across a configurable counting line, and presents the collected data through an interactive Streamlit dashboard.
 
